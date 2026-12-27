@@ -1,177 +1,76 @@
-<div align="center">
-
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX PORTAL: a luminous gateway with distinct tool destinations" />
-
-**[English](README.md) · [فارسی](README.fa.md)**
-
-</div>
-
 <div dir="rtl">
 
-# 🌀 PIMX PORTAL
+<!-- PIMX README · PIMX_PORTAL · generated, ink-night theme -->
+<p align="center">
+  <a href="https://pimxportal.pages.dev"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="PIMX PORTAL: برای هر ابزار یک پوستر، برای شروع یک جا."/></a>
+</p>
+<p align="center">
+  <a href="https://pimxportal.pages.dev"><img src="assets/pimx-readme/btn-live.fa.svg" height="52" alt="دیدن فهرست"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PORTAL"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-<!-- pimx-live-site:start -->
-## وب‌سایت آنلاین
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="نقشه‌ی این نقشه"/></p>
 
-**[مشاهدهٔ PIMX_PORTAL ↗](https://pimxportal.pages.dev/)**
-<!-- pimx-live-site:end -->
+<p align="center"><img src="assets/pimx-readme/02-story.fa.svg" width="100%" alt="یک قفسه، نه یک فهرست خشک"/></p>
 
-فهرست تصویری دوزبانه مجموعه PIMX؛ پوسترهای اختصاصی، بازدیدکننده را به ابزارها و بخش حمایت هدایت می‌کنند.
+<p align="center"><img src="assets/pimx-readme/03-posters.fa.svg" width="100%" alt="دیوار پوسترها"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PORTAL) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [بنر ثابت](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/04-spotlight.fa.svg" width="100%" alt="یک آرایه، کل دیوار"/></p>
 
-| نمای کلی | جزئیات |
-|:---|:---|
-| 🌀 تجربه | برنامه وب / تجربه مرورگری |
-| 🧰 فناوری | `React` · `Vite` · `TypeScript` · `Express` |
-| 🌐 زبان راهنما | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/05-features.fa.svg" width="100%" alt="چیزهایی که حس کامل بودن می‌ده"/></p>
 
-[✨ امکانات](#امکانات) · [🚀 شروع کار](#شروع-کار) · [⚙️ تنظیمات](#تنظیمات) · [🌍 استقرار](#استقرار)
+<p align="center"><img src="assets/pimx-readme/06-spotlight.fa.svg" width="100%" alt="جهت رو برگردون، ریتم رو نگه دار"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/07-stack.fa.svg" width="100%" alt="زیر پوسترها"/></p>
 
-<a id="امکانات"></a>
+<p align="center"><img src="assets/pimx-readme/08-flow.fa.svg" width="100%" alt="از سورس تا نسخه‌ی آنلاین"/></p>
 
-## ✨ امکانات
+<p align="center"><img src="assets/pimx-readme/09-spotlight.fa.svg" width="100%" alt="اول استاتیک، سرور اختیاری"/></p>
 
-| بخش | قابلیت موجود |
-|:---|:---|
-| ⚡ روند کار | پوستر مستقل و لینک مستقیم هر پروژه |
-| 🌐 تجربه کاربری | متن فارسی و انگلیسی و چیدمان راست و چپ |
-| ⚡ روند کار | کامپوننت React با حرکت و طراحی واکنش‌گرا |
-| 🔌 اتصال | سرور اختیاری Express برای نسخه ساخته‌شده |
+<a id="run-locally"></a>
 
-<a id="پشته-فنی"></a>
-
-## 🧰 پشته فنی
-
-| ابزار | نسخه یا منبع |
-|---|---|
-| React | `^19.2.1` |
-| Vite | `^7.1.7` |
-| TypeScript | `5.6.3` |
-| Express | `^4.21.2` |
-| Framer Motion | `^12.23.22` |
-| Tailwind CSS | `^4.1.14` |
-
-<a id="شروع-کار"></a>
-
-## 🚀 شروع کار
-
-Node.js 22.12 یا بالاتر و مدیر پکیج مشخص‌شده در package.json. نسخه وابستگی‌ها را مطابق فایل قفل نصب کنید.
+<p align="center"><img src="assets/pimx-readme/10-quick.fa.svg" width="100%" alt="اجرا روی سیستم خودت"/></p>
 
 <div dir="ltr">
 
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PORTAL.git
 cd PIMX_PORTAL
-
 pnpm install --frozen-lockfile
 pnpm run dev
-```
-
-</div>
-
-<a id="تنظیمات"></a>
-
-## ⚙️ تنظیمات
-
-کلیدهای زیر از فایل نمونه یا کد استخراج شده‌اند؛ همه الزاماً اجباری نیستند. مقدار و پیش‌فرض را در همان فایل بررسی و اسرار را فقط در محیط محلی یا هاست تنظیم کنید.
-
-| نام | کاربرد |
-|---|---|
-| `BUILT_IN_FORGE_API_KEY` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `BUILT_IN_FORGE_API_URL` | تنظیم برنامه؛ تعریف را در منبع بررسی کنید |
-| `PORT` | تنظیم برنامه؛ تعریف را در منبع بررسی کنید |
-
-<a id="استفاده"></a>
-
-## 🎯 استفاده
-
-فهرست پروژه‌ها را باز و پوستر موردنظر را انتخاب کنید. برای تغییر مقصد، آرایه projects در client/src/pages/Home.tsx را ویرایش کنید.
-
-<a id="ساختار-پروژه"></a>
-
-## 🗂️ ساختار پروژه
-
-| مسیر | نقش |
-|---|---|
-| [`assets/`](assets/) | فایل برند، رسانه و README |
-| [`client/`](client/) | برنامه مرورگر |
-| [`server/`](server/) | پیاده‌سازی سرور |
-| [`components.json`](components.json) | فایل ورودی یا تنظیم پروژه |
-| [`package.json`](package.json) | فایل ورودی یا تنظیم پروژه |
-| [`tsconfig.json`](tsconfig.json) | فایل ورودی یا تنظیم پروژه |
-| [`tsconfig.node.json`](tsconfig.node.json) | فایل ورودی یا تنظیم پروژه |
-
-<a id="فرمان‌ها-و-بررسی"></a>
-
-## 🧪 فرمان‌ها و بررسی
-
-| فرمان | کاربرد |
-|:---|:---|
-| `pnpm run dev` | 🧑‍💻 سرور توسعه |
-| `pnpm run build` | 📦 ساخت نسخه انتشار |
-| `pnpm run start` | ▶️ سرور برنامه |
-| `pnpm run preview` | 👀 پیش‌نمایش خروجی |
-| `pnpm run check` | 🔎 بررسی کد |
-
-<div dir="ltr">
-
-```bash
-pnpm run dev
+# production
 pnpm run build
-pnpm run start
-pnpm run preview
-pnpm run check
+pnpm start
 ```
 
 </div>
 
-این‌ها فرمان‌های موجود در package.json هستند؛ فهرست بالا گزارش اجرای آزمون نیست. فرمان تست ممکن است مرورگر، سرویس یا دیتابیس آماده بخواهد.
+<p align="center"><img src="assets/pimx-readme/11-walkthrough.fa.svg" width="100%" alt="اضافه کردن پوستر ۱۴"/></p>
 
-<a id="استقرار"></a>
+<p align="center"><img src="assets/pimx-readme/12-tree.fa.svg" width="100%" alt="نقشه‌ی پروژه"/></p>
 
-## 🌍 استقرار
+<p align="center"><img src="assets/pimx-readme/13-limits.fa.svg" width="100%" alt="کاری که یک فهرست نمی‌تونه بکنه"/></p>
 
-خروجی build را مطابق معماری منتشر کنید: پروژه دارای server به فرایند Node نیاز دارد؛ رابط Vite استاتیک می‌تواند از dist میزبانی شود. توابع Pages، KV یا D1 به تنظیم مستقل نیاز دارند.
+<p align="center"><img src="assets/pimx-readme/14-faq.fa.svg" width="100%" alt="سؤال‌های کوتاه"/></p>
 
-<a id="محدودیت‌ها"></a>
+<p align="center"><img src="assets/pimx-readme/15-timeline.fa.svg" width="100%" alt="دیوار چطور بالا رفت"/></p>
 
-## 📌 محدودیت‌ها
+<p align="center"><img src="assets/pimx-readme/16-related.fa.svg" width="100%" alt="پوسترهایی که ارزش اول باز کردن دارن"/></p>
 
-این پروژه فهرست است و برنامه‌های مقصد جداگانه اجرا می‌شوند. آدرس‌های بیرونی ممکن است تغییر کنند و باید پیش از انتشار بررسی شوند.
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_MORPH"><img src="assets/pimx-readme/btn-rel0.fa.svg" height="46" alt="PIMX MORPH"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_NODE"><img src="assets/pimx-readme/btn-rel1.fa.svg" height="46" alt="PIMX NODE"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WEATHER"><img src="assets/pimx-readme/btn-rel2.fa.svg" height="46" alt="PIMX WEATHER"/></a>
+</p>
 
-<a id="رفع-مشکل"></a>
+<p align="center"><img src="assets/pimx-readme/17-credits.fa.svg" width="100%" alt="مجوز و اعتبارها"/></p>
 
-## 🛠️ رفع مشکل
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
 
-- پکیج غایب: وابستگی را با مدیر پکیج پروژه نصب کنید.
-- خطای API یا شبکه: آدرس، سرویس و اتصال میزبانی را بررسی کنید.
-- فایل قدیمی: در صورت وجود اسکریپت ساخت، build و کش مرورگر را تازه کنید.
-
-<a id="مشارکت"></a>
-
-## 🤝 مشارکت
-
-برای تغییر، شاخه مستقل بسازید، رفتار فعلی را بررسی کنید و توضیح روشن همراه تغییر بفرستید. اطلاعات خصوصی، خروجی build و دیتابیس محلی را commit نکنید.
-
-<a id="مجوز"></a>
-
-## 📄 مجوز
-
-متن مجوز در فایل زیر است؛ حقوق منابع و وابستگی‌های شخص ثالث ممکن است متفاوت باشد: [LICENSE](LICENSE).
-
----
-
-ساخته‌شده در مجموعه **PIMX** · مستندات فارسی و انگلیسی.
-
----
-
-<div align="center">
-
-🌀 **PIMX PORTAL** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
 </div>
